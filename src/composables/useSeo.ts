@@ -2,7 +2,7 @@ import { useHead } from '@unhead/vue'
 import { computed, type MaybeRef, unref } from 'vue'
 
 const SITE_NAME = 'ACGTI'
-const SITE_URL = 'https://acgti.tianxingleo.top'
+const SITE_URL = 'https://github.com/xvfeiran/ACGTI'
 
 interface SeoOptions {
   title: MaybeRef<string>
