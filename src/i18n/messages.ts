@@ -58,8 +58,8 @@ export const messages = {
           star: '去 GitHub Star ✨',
           feedback: '如果你希望新增角色，或想改进题目、现有角色与结果文案，欢迎直接提',
           issue: 'Issue',
-          saurlaxCreditBefore: '特别鸣谢 ',
-          saurlaxCreditAfter: ' 提供 GPT-5.4 Token 支持',
+          saurlaxCreditBefore: '',
+          saurlaxCreditAfter: '',
           sowieeeCreditBefore: '感谢台湾网友 ',
           sowieeeCreditAfter: ' 协助修正 zh-TW 文案',
         },
@@ -69,7 +69,7 @@ export const messages = {
       language: {
         label: '语言',
       },
-      common: { sponsored: '赞助内容', unknownCharacter: '未知角色', unknownSeries: '未知作品', shareCode: '我在 ACGTI 命中的角色代码是 {code}', shareCharacter: '命中角色：{name}（{series}）', shareUnknown: '命中角色：未知角色', shareRarity: '稀有评级：{tier}（第 {rank}/{total} 名）', shareProbability: '理论命中率：{prob}%', shareProbabilityDesc: '该概率是随机答卷基线下的角色命中率，用于说明统计分布，不再直接等同于展示稀有度。', shareArchetype: '对应原型：{name}', shareRole: '剧情位置：{role}', shareFooterProject: '项目地址：https://github.com/tianxingleo/ACGTI', shareFooterStar: '如果觉得有趣，欢迎在 GitHub 给我们点个 Star ⭐', shareFooterCta: '来测测你的二次元角色代码 → {url}', exportSuccess: '海报已导出为 PNG。', exportFail: '导出失败，请稍后重试。', copySuccess: '分享文案已复制。', copyFail: '复制失败，请手动截图。' },
+      common: { sponsored: '赞助内容', unknownCharacter: '未知角色', unknownSeries: '未知作品', shareCode: '我在 ACGTI 命中的角色代码是 {code}', shareCharacter: '命中角色：{name}（{series}）', shareUnknown: '命中角色：未知角色', shareRarity: '稀有评级：{tier}（第 {rank}/{total} 名）', shareProbability: '理论命中率：{prob}%', shareProbabilityDesc: '该概率是随机答卷基线下的角色命中率，用于说明统计分布，不再直接等同于展示稀有度。', shareArchetype: '对应原型：{name}', shareRole: '剧情位置：{role}', shareFooterProject: '项目地址：https://github.com/xvfeiran/ACGTI', shareFooterStar: '如果觉得有趣，欢迎在 GitHub 给我们点个 Star ⭐', shareFooterCta: '来测测你的二次元角色代码 → {url}', exportSuccess: '海报已导出为 PNG。', exportFail: '导出失败，请稍后重试。', copySuccess: '分享文案已复制。', copyFail: '复制失败，请手动截图。' },
     },
     home: {
       updateBadge: {
@@ -428,7 +428,7 @@ export const messages = {
       eyebrow: '关于 ACGTI',
       title: '以 MBTI 为骨架，用二次元角色代码给你一个好玩的人格标签。',
       leadA: 'ACGTI（ACG Type Indicator）是一个以 MBTI 为基础的二次元角色原型测试站点。通过回答情境式问题，获得唯一命中的角色代码、维度倾向比例，以及对应的二次元角色原型解析。前端部署在 Cloudflare Pages 上，后端使用 Cloudflare Pages Functions + D1 数据库进行匿名统计。',
-      leadB: '项目完全开源，代码仓库：GitHub - tianxingleo/ACGTI。欢迎 Star、欢迎 Fork、欢迎 Issue、欢迎 PR。如果你希望新增角色，或对题目设计、现有角色映射与结果文案有改进意见，也非常欢迎参与讨论。',
+      leadB: '项目完全开源，代码仓库：GitHub - xvfeiran/ACGTI。欢迎 Star、欢迎 Fork、欢迎 Issue、欢迎 PR。如果你希望新增角色，或对题目设计、现有角色映射与结果文案有改进意见，也非常欢迎参与讨论。',
       star: '去 GitHub 点亮 Star ⭐',
       feedbackIntro: '如果你有角色增补或题目、现有角色方面的修改建议，也欢迎直接提',
       issue: 'Issue',
@@ -436,7 +436,7 @@ export const messages = {
       faqTitle: 'ACGTI 入口与常见疑问',
       faqLead: '这组问答覆盖搜索里最常见的几个问题，方便用户和搜索引擎快速理解 ACGTI 官网、项目定位与测试入口。',
       faqItems: [
-        ['ACGTI 官网在哪里？', 'ACGTI 的官网是 acgti.tianxingleo.top，首页会直接提供测试入口、项目说明和角色库入口。'],
+        ['ACGTI 官网在哪里？', 'ACGTI 的官网是 github.com/xvfeiran/ACGTI，首页会直接提供测试入口、项目说明和角色库入口。'],
         ['ACGTI 和 MBTI 是什么关系？', 'ACGTI 以 MBTI 四维作为底层判定框架，但对外展示的是二次元角色代码、角色原型和对应解析。结果以自定义角色代码为核心标签，MBTI 编码仅作为内部计算依据。'],
         ['ACGTI 有排行榜吗？', '有。ACGTI 提供「全网人格分布」统计页，展示 8 大原型和角色的匿名命中排行。数据由 Cloudflare D1 数据库收集，每 15 分钟更新一次。'],
         ['测试结果是随机的吗？', '不是。每道题的选项会沿 MBTI 四个维度（E/I、S/N、T/F、J/P）计分，最终根据各维度倾向比例映射到对应的原型和唯一角色。'],
@@ -589,8 +589,8 @@ export const messages = {
           star: '去 GitHub Star ✨',
           feedback: '如果你希望新增角色，或想改進題目、現有角色與結果文案，歡迎直接提',
           issue: 'Issue',
-          saurlaxCreditBefore: '特別感謝 ',
-          saurlaxCreditAfter: ' 提供 GPT-5.4 Token 支持',
+          saurlaxCreditBefore: '',
+          saurlaxCreditAfter: '',
           sowieeeCreditBefore: '感謝台灣朋友 ',
           sowieeeCreditAfter: ' 協助修正 zh-TW 文案',
         },
@@ -598,7 +598,7 @@ export const messages = {
         socialLinks: { xiaoheihe: '小黑盒', bilibili: '嗶哩嗶哩', xiaohongshu: '小紅書', github: 'GitHub' },
       },
       language: { label: '語言' },
-      common: { sponsored: '贊助內容', unknownCharacter: '未知角色', unknownSeries: '未知作品', shareCode: '我在 ACGTI 命中的角色代碼是 {code}', shareCharacter: '命中角色：{name}（{series}）', shareUnknown: '命中角色：未知角色', shareRarity: '稀有評級：{tier}（第 {rank}/{total} 名）', shareProbability: '理論命中率：{prob}%', shareProbabilityDesc: '該機率是隨機答卷基線下的角色命中率，用來說明統計分布，不再直接等同於展示稀有度。', shareArchetype: '對應原型：{name}', shareRole: '劇情位置：{role}', shareFooterProject: '專案地址：https://github.com/tianxingleo/ACGTI', shareFooterStar: '如果覺得有趣，歡迎在 GitHub 給我們點個 Star ⭐', shareFooterCta: '來測測你的二次元角色代碼 → {url}', exportSuccess: '海報已匯出為 PNG。', exportFail: '匯出失敗，請稍後重試。', copySuccess: '分享文案已複製。', copyFail: '複製失敗，請手動截圖。' },
+      common: { sponsored: '贊助內容', unknownCharacter: '未知角色', unknownSeries: '未知作品', shareCode: '我在 ACGTI 命中的角色代碼是 {code}', shareCharacter: '命中角色：{name}（{series}）', shareUnknown: '命中角色：未知角色', shareRarity: '稀有評級：{tier}（第 {rank}/{total} 名）', shareProbability: '理論命中率：{prob}%', shareProbabilityDesc: '該機率是隨機答卷基線下的角色命中率，用來說明統計分布，不再直接等同於展示稀有度。', shareArchetype: '對應原型：{name}', shareRole: '劇情位置：{role}', shareFooterProject: '專案地址：https://github.com/xvfeiran/ACGTI', shareFooterStar: '如果覺得有趣，歡迎在 GitHub 給我們點個 Star ⭐', shareFooterCta: '來測測你的二次元角色代碼 → {url}', exportSuccess: '海報已匯出為 PNG。', exportFail: '匯出失敗，請稍後重試。', copySuccess: '分享文案已複製。', copyFail: '複製失敗，請手動截圖。' },
     },
     home: {
       updateBadge: {
@@ -1257,7 +1257,7 @@ export const messages = {
       eyebrow: '關於 ACGTI',
       title: '以 MBTI 為骨架，用二次元角色代碼給你一個好玩的人格標籤。',
       leadA: 'ACGTI（ACG Type Indicator）是一個以 MBTI 為基礎的二次元角色原型測試站點。透過回答情境式問題，獲得唯一命中的角色代碼、維度傾向比例，以及對應的二次元角色原型解析。前端部署在 Cloudflare Pages 上，後端使用 Cloudflare Pages Functions + D1 資料庫進行匿名統計。',
-      leadB: '專案完全開源，程式碼倉庫：GitHub - tianxingleo/ACGTI。歡迎 Star、歡迎 Fork、歡迎 Issue、歡迎 PR。如果你希望新增角色，或對題目設計、現有角色映射與結果文案有改進意見，也非常歡迎參與討論。',
+      leadB: '專案完全開源，程式碼倉庫：GitHub - xvfeiran/ACGTI。歡迎 Star、歡迎 Fork、歡迎 Issue、歡迎 PR。如果你希望新增角色，或對題目設計、現有角色映射與結果文案有改進意見，也非常歡迎參與討論。',
       star: '去 GitHub 點亮 Star ⭐',
       feedbackIntro: '如果你有角色增補或題目、現有角色方面的修改建議，也歡迎直接提',
       issue: 'Issue',
@@ -1265,7 +1265,7 @@ export const messages = {
       faqTitle: 'ACGTI 入口與常見疑問',
       faqLead: '這組問答覆蓋搜尋裡最常見的幾個問題，方便使用者和搜尋引擎快速理解 ACGTI 官網、專案定位與測試入口。',
       faqItems: [
-        ['ACGTI 官網在哪裡？', 'ACGTI 的官網是 acgti.tianxingleo.top，首頁會直接提供測試入口、專案說明和角色庫入口。'],
+        ['ACGTI 官網在哪裡？', 'ACGTI 的官網是 github.com/xvfeiran/ACGTI，首頁會直接提供測試入口、專案說明和角色庫入口。'],
         ['ACGTI 和 MBTI 是什麼關係？', 'ACGTI 以 MBTI 四維作為底層判定框架，但對外展示的是二次元角色代碼、角色原型和對應解析。結果以自訂角色代碼為核心標籤，MBTI 編碼僅作為內部計算依據。'],
         ['ACGTI 有排行榜嗎？', '有。ACGTI 提供「全網人格分佈」統計頁，展示 8 大原型和角色的匿名命中排行。資料由 Cloudflare D1 資料庫收集，每 15 分鐘更新一次。'],
         ['測試結果是隨機的嗎？', '不是。每道題的選項會沿 MBTI 四個維度（E/I、S/N、T/F、J/P）計分，最終根據各維度傾向比例映射到對應的原型和唯一角色。'],
@@ -1385,7 +1385,7 @@ export const messages = {
       faqTitle: 'Clarifying the ACGTI brand and entry points',
       faqLead: 'These questions cover the terms most often searched by users and help both readers and search engines understand the official site, project scope, and test entry.',
       faqItems: [
-        ['Where is the official ACGTI site?', 'The official site is acgti.tianxingleo.top. The home page leads to the quiz, project overview, and character library.'],
+        ['Where is the official ACGTI site?', 'The official site is github.com/xvfeiran/ACGTI. The home page leads to the quiz, project overview, and character library.'],
         ['How is ACGTI related to MBTI?', 'ACGTI uses the four MBTI dimensions as its base scoring model, but presents the result as anime character codes and archetypes.'],
         ['Why should I read the About page first?', 'The About page explains the project position, open-source status, current boundaries, and roadmap so visitors can quickly understand what ACGTI is for.'],
       ],
@@ -1417,8 +1417,8 @@ export const messages = {
           star: 'Star on GitHub ✨',
           feedback: 'Want a new character added, or improvements to questions, current characters, or result copy? Open an',
           issue: 'issue',
-          saurlaxCreditBefore: 'Special thanks to ',
-          saurlaxCreditAfter: ' for GPT-5.4 Token support',
+          saurlaxCreditBefore: '',
+          saurlaxCreditAfter: '',
           sowieeeCreditBefore: 'Thanks to Taiwan contributor ',
           sowieeeCreditAfter: ' for helping revise the zh-TW copy',
         },
@@ -1426,7 +1426,7 @@ export const messages = {
         socialLinks: { xiaoheihe: 'Xiaoheihe', bilibili: 'Bilibili', xiaohongshu: 'Xiaohongshu', github: 'GitHub' },
       },
       language: { label: 'Language' },
-      common: { sponsored: 'Sponsored', unknownCharacter: 'Unknown character', unknownSeries: 'Unknown series', shareCode: 'My ACGTI character code is {code}', shareCharacter: 'Character: {name} ({series})', shareUnknown: 'Character: Unknown', shareRarity: 'Rarity tier: {tier} (#{rank}/{total})', shareProbability: 'Baseline hit rate: {prob}%', shareProbabilityDesc: 'This probability is the character hit rate under the random-answer baseline. It explains the statistical spread rather than serving as the main rarity label.', shareArchetype: 'Archetype: {name}', shareRole: 'Narrative Role: {role}', shareFooterProject: 'GitHub: https://github.com/tianxingleo/ACGTI', shareFooterStar: 'If you had fun, a GitHub Star would really help ⭐', shareFooterCta: 'Find your anime character code → {url}', exportSuccess: 'Poster exported as PNG.', exportFail: 'Export failed, try again.', copySuccess: 'Text copied to clipboard.', copyFail: 'Copy failed, screenshot instead.' },
+      common: { sponsored: 'Sponsored', unknownCharacter: 'Unknown character', unknownSeries: 'Unknown series', shareCode: 'My ACGTI character code is {code}', shareCharacter: 'Character: {name} ({series})', shareUnknown: 'Character: Unknown', shareRarity: 'Rarity tier: {tier} (#{rank}/{total})', shareProbability: 'Baseline hit rate: {prob}%', shareProbabilityDesc: 'This probability is the character hit rate under the random-answer baseline. It explains the statistical spread rather than serving as the main rarity label.', shareArchetype: 'Archetype: {name}', shareRole: 'Narrative Role: {role}', shareFooterProject: 'GitHub: https://github.com/xvfeiran/ACGTI', shareFooterStar: 'If you had fun, a GitHub Star would really help ⭐', shareFooterCta: 'Find your anime character code → {url}', exportSuccess: 'Poster exported as PNG.', exportFail: 'Export failed, try again.', copySuccess: 'Text copied to clipboard.', copyFail: 'Copy failed, screenshot instead.' },
     },
     home: {
       updateBadge: {
@@ -1963,7 +1963,7 @@ export const messages = {
       eyebrow: 'About ACGTI',
       title: 'MBTI underneath, anime character code on top.',
       leadA: 'ACGTI, short for ACG Type Indicator, is an anime-flavored personality archetype site built on top of MBTI. You answer situational prompts and receive one character code, dimension percentages, and an archetype explanation.',
-      leadB: 'The project is fully open source at GitHub - tianxingleo/ACGTI. Stars, forks, issues, and PRs are welcome. Suggestions for new characters or improvements to questions, current characters, and result copy are especially welcome.',
+      leadB: 'The project is fully open source at GitHub - xvfeiran/ACGTI. Stars, forks, issues, and PRs are welcome. Suggestions for new characters or improvements to questions, current characters, and result copy are especially welcome.',
       star: 'Star on GitHub ⭐',
       feedbackIntro: 'If you want to suggest more characters or improvements to the questions and current characters, open an',
       issue: 'issue',
@@ -1971,7 +1971,7 @@ export const messages = {
       faqTitle: 'Common questions about ACGTI',
       faqLead: 'These questions cover what users search for most often, helping both readers and search engines understand the official site, project scope, and test entry.',
       faqItems: [
-        ['Where is the official ACGTI site?', 'The official site is acgti.tianxingleo.top. The home page leads to the quiz, project overview, and character library.'],
+        ['Where is the official ACGTI site?', 'The official site is github.com/xvfeiran/ACGTI. The home page leads to the quiz, project overview, and character library.'],
         ['How is ACGTI related to MBTI?', 'ACGTI uses the four MBTI dimensions as its base scoring model, but presents the result as anime character codes and archetypes. MBTI codes are used internally for calculation only.'],
         ['Does ACGTI have a leaderboard?', 'Yes. ACGTI provides a "Global Personality Distribution" stats page showing anonymous match rankings for 8 archetypes and individual characters. Data is collected via Cloudflare D1 and updated every 15 minutes.'],
         ['Are the results random?', 'No. Each answer scores along the four MBTI dimensions (E/I, S/N, T/F, J/P). The final dimension ratios determine which archetype and unique character you match.'],
@@ -2116,7 +2116,7 @@ export const messages = {
           feedback: '追加してほしいキャラや、問題文・既存キャラ・結果文案の改善案があれば、',
           issue: 'Issue',
           saurlaxCreditBefore: '',
-          saurlaxCreditAfter: ' さんによる GPT-5.4 Token サポートに感謝',
+          saurlaxCreditAfter: '',
           sowieeeCreditBefore: '台湾の協力者 ',
           sowieeeCreditAfter: ' さんによる zh-TW 文案修正への協力に感謝',
         },
@@ -2124,7 +2124,7 @@ export const messages = {
         socialLinks: { xiaoheihe: 'Xiaoheihe', bilibili: 'Bilibili', xiaohongshu: 'Xiaohongshu', github: 'GitHub' },
       },
       language: { label: '言語' },
-      common: { sponsored: 'スポンサー', unknownCharacter: '不明なキャラ', unknownSeries: '不明な作品', shareCode: '私のACGTIキャラコードは {code}', shareCharacter: '命中キャラ：{name}（{series}）', shareUnknown: '命中キャラ：不明', shareRarity: '希少ランク：{tier}（{rank}/{total}位）', shareProbability: '理論命中率：{prob}%', shareProbabilityDesc: 'この確率はランダム回答ベースラインでのキャラ出現率です。統計分布を示すための値であり、そのまま表示上の希少度ではありません。', shareArchetype: '対応原型：{name}', shareRole: '役割：{role}', shareFooterProject: 'プロジェクト：https://github.com/tianxingleo/ACGTI', shareFooterStar: '楽しめたら GitHub で Star をお願いします ⭐', shareFooterCta: 'あなたの二次元キャラコードを診断 → {url}', exportSuccess: 'ポスターをPNGとしてエクスポートしました', exportFail: 'エクスポートに失敗しました', copySuccess: 'テキストをコピーしました', copyFail: 'コピーに失敗しました' },
+      common: { sponsored: 'スポンサー', unknownCharacter: '不明なキャラ', unknownSeries: '不明な作品', shareCode: '私のACGTIキャラコードは {code}', shareCharacter: '命中キャラ：{name}（{series}）', shareUnknown: '命中キャラ：不明', shareRarity: '希少ランク：{tier}（{rank}/{total}位）', shareProbability: '理論命中率：{prob}%', shareProbabilityDesc: 'この確率はランダム回答ベースラインでのキャラ出現率です。統計分布を示すための値であり、そのまま表示上の希少度ではありません。', shareArchetype: '対応原型：{name}', shareRole: '役割：{role}', shareFooterProject: 'プロジェクト：https://github.com/xvfeiran/ACGTI', shareFooterStar: '楽しめたら GitHub で Star をお願いします ⭐', shareFooterCta: 'あなたの二次元キャラコードを診断 → {url}', exportSuccess: 'ポスターをPNGとしてエクスポートしました', exportFail: 'エクスポートに失敗しました', copySuccess: 'テキストをコピーしました', copyFail: 'コピーに失敗しました' },
     },
     home: {
       updateBadge: {
@@ -2661,7 +2661,7 @@ export const messages = {
       eyebrow: 'ACGTI について',
       title: '骨組みは MBTI、見せ方は二次元キャラコード。',
       leadA: 'ACGTI は ACG Type Indicator の略で、MBTI を土台にした二次元キャラ原型テストです。状況質問に答えると、1 つのキャラコード、軸の比率、原型解説が返ってきます。',
-      leadB: 'プロジェクトは GitHub - tianxingleo/ACGTI で完全公開されています。Star、Fork、Issue、PR を歓迎します。追加してほしいキャラや、問題文・既存キャラ対応・結果文案の改善案も歓迎です。',
+      leadB: 'プロジェクトは GitHub - xvfeiran/ACGTI で完全公開されています。Star、Fork、Issue、PR を歓迎します。追加してほしいキャラや、問題文・既存キャラ対応・結果文案の改善案も歓迎です。',
       star: 'GitHub で Star ⭐',
       feedbackIntro: 'キャラ追加案や、問題文・既存キャラまわりの改善案があれば、',
       issue: 'Issue',
@@ -2669,7 +2669,7 @@ export const messages = {
       faqTitle: 'ACGTI の入口とよくある疑問',
       faqLead: '検索でよく見られる疑問を先回りしてまとめています。公式サイト、プロジェクトの位置づけ、テストの仕組みをすぐ把握できます。',
       faqItems: [
-        ['ACGTI の公式サイトはどこですか？', '公式サイトは acgti.tianxingleo.top です。トップページからテスト、プロジェクト説明、キャラ図鑑へ進めます。'],
+        ['ACGTI の公式サイトはどこですか？', '公式サイトは github.com/xvfeiran/ACGTI です。トップページからテスト、プロジェクト説明、キャラ図鑑へ進めます。'],
         ['ACGTI と MBTI の関係は？', 'ACGTI は MBTI の 4 軸を判定基盤にしつつ、結果は二次元キャラコードと原型として見せる設計です。MBTI コードは内部計算のみに使用し、表示はキャラコードが中心です。'],
         ['ACGTI にランキングはありますか？', 'はい。「全世界の性格分佈」統計ページがあり、8 原型とキャラの匿名マッチランキングを表示します。データは Cloudflare D1 で収集され、15 分ごとに更新されます。'],
         ['テスト結果はランダムですか？', 'いいえ。各問題の選択肢は MBTI の 4 軸（E/I、S/N、T/F、J/P）に沿って採点され、最終的な軸比率に基づいて対応する原型と 1 キャラにマッピングされます。'],

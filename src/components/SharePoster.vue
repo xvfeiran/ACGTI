@@ -235,8 +235,6 @@ const raritySummaryLabel = computed(() => {
               <div class="footer-desc">{{ t('result.testNote', undefined, '你的社交白皮书') }}</div>
             </div>
             <div class="footer-links">
-              <span class="footer-link-item">github.com/tianxingleo/ACGTI</span>
-              <span class="footer-link-item">acgti.tianxingleo.top</span>
             </div>
           </div>
         </div>

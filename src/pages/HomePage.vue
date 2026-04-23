@@ -62,55 +62,6 @@
       </div>
     </section>
 
-    <section v-if="homeAdSlot" class="ad-section">
-      <div class="container">
-        <AdsenseSlot :slot="homeAdSlot" :label="t('app.common.sponsored')" />
-      </div>
-    </section>
-
-    <!-- GitHub Star Call to Action -->
-    <section class="feature feature-light text-center" style="padding-top: 5rem; padding-bottom: 5rem;">
-      <div class="container">
-        <h2 class="feature-title" style="margin-bottom: 1rem;">{{ t('home.ossTitle') }}</h2>
-        <p class="feature-copy" style="max-width: 600px; margin: 0 auto 2.5rem;">{{ t('home.ossCopy') }}</p>
-        <a href="https://github.com/tianxingleo/ACGTI" target="_blank" rel="noopener noreferrer" class="btn btn-green" style="display: inline-flex; justify-content: center; align-items: center; gap: 0.5rem; max-width: 250px; margin: 0 auto;">
-          <svg style="width: 1.25rem; height: 1.25rem;" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-          {{ t('home.ossButton') }}
-        </a>
-        <p class="feature-copy" style="max-width: 600px; margin: 1rem auto 0; font-size: 0.95rem; color: #6b7680;">
-          {{ t('home.ossHint') }}
-          <a href="https://github.com/tianxingleo/ACGTI/issues" target="_blank" rel="noopener noreferrer" style="color: #3ba17c; font-weight: 700; text-decoration: none;">{{ t('home.ossIssue') }}</a>
-        </p>
-      </div>
-    </section>
-
-    <!-- Community Discussion Section -->
-    <section class="feature feature-light text-center community-section" style="padding-top: 4rem; padding-bottom: 4rem;" v-reveal>
-      <div class="container">
-        <p class="feature-tag tag-green">Community</p>
-        <h2 class="feature-title" style="margin-bottom: 0.5rem;">{{ t('home.communityTitle') }}</h2>
-        <div class="community-grid">
-          <a
-            v-for="(card, idx) in communityCards"
-            :key="idx"
-            href="https://github.com/tianxingleo/ACGTI/discussions"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="community-card"
-          >
-            <span class="community-card-icon" :class="`icon-${card.icon}`">
-              <svg v-if="card.icon === 'nominate'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 00-4-4H6a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><line x1="19" y1="8" x2="19" y2="14"/><line x1="22" y1="11" x2="16" y2="11"/></svg>
-              <svg v-else-if="card.icon === 'bug'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v4"/><path d="M16 2v4"/><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M2 12h4"/><path d="M18 12h4"/><path d="M6 18l-2 2"/><path d="M18 18l2 2"/></svg>
-              <svg v-else-if="card.icon === 'announce'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-              <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
-            </span>
-            <h3 class="community-card-title">{{ card.title }}</h3>
-            <p class="community-card-desc">{{ card.desc }}</p>
-          </a>
-        </div>
-      </div>
-    </section>
-
     <section class="cta">
       <div class="cta-top-wave"></div>
       <div class="container cta-inner">
@@ -142,11 +93,11 @@ useSeo({
     '@type': 'WebSite',
     name: 'ACGTI',
     alternateName: 'ACG Type Indicator',
-    url: 'https://acgti.tianxingleo.top',
+    url: 'https://github.com/xvfeiran/ACGTI',
     description: '以 MBTI 为基础的二次元角色原型测试',
     potentialAction: {
       '@type': 'TakeAction',
-      target: 'https://acgti.tianxingleo.top/quiz',
+      target: 'https://github.com/xvfeiran/ACGTI',
       name: '开始测试',
     },
   },
